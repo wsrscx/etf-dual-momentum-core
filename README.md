@@ -4,6 +4,12 @@
 
 A pure signal core for a 12-ETF dual-momentum rotation strategy. It turns a price panel and current quotes into ranked candidates and a Top 1 target. For research, education and backtesting.
 
+## 声明
+
+> **本策略疑似严重过拟合。**
+>
+> 原作者：Momo动量买地球。
+
 ## 特性
 
 - 20 日加权斜率 V1 打分
@@ -138,7 +144,9 @@ result = select_target(panel, quotes, '2026-10-30')
 
 ## 免责声明
 
-本项目仅用于研究和教育，不构成投资建议。任何策略都存在风险，历史表现不代表未来收益。作者不对使用本代码造成的任何损失负责。
+本项目仅用于研究和教育，不构成投资建议。
+
+- 本策略疑似存在严重过拟合，历史回测结果可能无法复现。任何策略都存在风险，历史表现不代表未来收益。作者不对使用本代码造成的任何损失负责。
 
 ## License
 
