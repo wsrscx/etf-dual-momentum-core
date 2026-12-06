@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etf-dual-momentum-core"
+version = "0.1.0"
+description = "Pure signal core for a 12-ETF dual-momentum rotation strategy."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "imwzr"}]
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[tool.setuptools]
+packages = ["strategy_core"]
